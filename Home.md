@@ -14,7 +14,7 @@
 ### Applications
 * [End-to-end encryption messaging App](<https://github.com/nwtgck/piping-chat-web>)
 * [URL-getting agent](<https://github.com/nwtgck/piping-url-agent>)
-* [[WIP] Phone for Android](<https://github.com/nwtgck/piping-phone-android>)
+* [Phone for Android](<https://github.com/nwtgck/piping-phone-android>)
 
 ### Other Implementations
 * [Piping Server written in Go language](<https://github.com/nwtgck/go-piping-server>)
