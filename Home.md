@@ -18,3 +18,17 @@
 
 ### Other Implementations
 * [Piping Server written in Go language](<https://github.com/nwtgck/go-piping-server>)
+
+
+## Applications using Piping Server
+* [GitHub Topic](https://github.com/topics/piping-server)
+
+
+## Posts
+### English
+* [DEV - nwtgck](https://dev.to/nwtgck/data-streaming-with-every-device-over-httphttps-mo4)
+
+## Japanese
+* [Qiita - nwtgck](https://qiita.com/nwtgck/items/78309fc529da7776cba0)
+* [Qiita - Cryolite](https://qiita.com/Cryolite/items/ed8fa237dd8eab54ef2f)
+* [Scrapbox - nwtgck](https://scrapbox.io/nwtgck/search/page?q=%23Piping_Server)
