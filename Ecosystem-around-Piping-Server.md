@@ -15,7 +15,7 @@
 * [End-to-end encryption messaging App](https://github.com/nwtgck/piping-chat-web)
 * [URL-getting agent](https://github.com/nwtgck/piping-url-agent)
 * Phone
-  - NOTE: currently the following two projects are not compatible
+  - NOTE: currently the following two projects are not compatible with each other
   - [For Android-to-Android](https://github.com/nwtgck/piping-phone-android)
   - [For Web Browser-to-Web Browser](https://github.com/nwtgck/piping-phone-web)
 * [Chunked File Transfer](https://github.com/nwtgck/piping-chunk-web)
