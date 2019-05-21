@@ -18,8 +18,8 @@
   - NOTE: currently the following two projects are not compatible
   - [For Android-to-Android](https://github.com/nwtgck/piping-phone-android)
   - [For Web Browser-to-Web Browser](https://github.com/nwtgck/piping-phone-web)
-* [Chunked Transfer](https://github.com/nwtgck/piping-chunk-web)
-* [Drawing](https://github.com/nwtgck/piping-draw-web)
+* [Chunked File Transfer](https://github.com/nwtgck/piping-chunk-web)
+* [Share Drawing/Handwriting](https://github.com/nwtgck/piping-draw-web)
 
 ### Other Implementations
 * [Piping Server written in Go language](<https://github.com/nwtgck/go-piping-server>)
