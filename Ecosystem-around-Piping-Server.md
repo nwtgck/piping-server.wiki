@@ -14,8 +14,12 @@
 ### Applications
 * [End-to-end encryption messaging App](https://github.com/nwtgck/piping-chat-web)
 * [URL-getting agent](https://github.com/nwtgck/piping-url-agent)
-* [Phone for Android](https://github.com/nwtgck/piping-phone-android)
+* Phone
+  - NOTE: currently the following two projects are not compatible
+  - [For Android-to-Android](https://github.com/nwtgck/piping-phone-android)
+  - [For Web Browser-to-Web Browser](https://github.com/nwtgck/piping-phone-web)
 * [Chunked Transfer](https://github.com/nwtgck/piping-chunk-web)
+* [Drawing](https://github.com/nwtgck/piping-draw-web)
 
 ### Other Implementations
 * [Piping Server written in Go language](<https://github.com/nwtgck/go-piping-server>)
