@@ -6,13 +6,13 @@
 * [Docker image](<https://hub.docker.com/r/nwtgck/piping-server>)
 * [Mimal docker image](<https://github.com/nwtgck/bytenode-piping-server>)
 * [Node.js on GraalVM](<https://github.com/nwtgck/docker-graalvm-node-piping-server>)
-* [HTTP/2](<https://github.com/nwtgck/piping-server-http2-docker-compose>)
+* [HTTP/2 by reverse proxy](<https://github.com/nwtgck/piping-server-http2-docker-compose>)
 * [Load balancer](<https://github.com/nwtgck/piping-server-load-balancer-docker-compose>)
 * [Now - ZEIT](https://github.com/nwtgck/piping-server-now)
 * [Tor Hidden Service](<https://github.com/nwtgck/piping-server-hidden-service-docker-compose>)
 
 ### Applications
-* [End-to-end encryption messaging App](https://github.com/nwtgck/piping-chat-web)
+* [End-to-end encryption & public key authemtication messaging](https://github.com/nwtgck/piping-chat-web)
 * Phone
   - NOTE: currently the following two projects are not compatible with each other
   - [For Android-to-Android](https://github.com/nwtgck/piping-phone-android)
