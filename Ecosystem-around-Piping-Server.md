@@ -18,8 +18,8 @@
   - [For Android-to-Android](https://github.com/nwtgck/piping-phone-android)
   - [For Web Browser-to-Web Browser](https://github.com/nwtgck/piping-phone-web)
 * [Chunked File Transfer](https://github.com/nwtgck/piping-chunk-web)
-* [Screen Sharing](https://github.com/nwtgck/piping-screen-share-web)
-* [Share Drawing/Handwriting](https://github.com/nwtgck/piping-draw-web)
+* [Screen sharing](https://github.com/nwtgck/piping-screen-share-web)
+* [Drawing/Handwriting sharing](https://github.com/nwtgck/piping-draw-web)
 * [URL-getting agent](https://github.com/nwtgck/piping-url-agent)
 
 ### Other Implementations
