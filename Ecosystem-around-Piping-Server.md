@@ -24,7 +24,7 @@
 
 ### Other Implementations
 * [Piping Server written in Go language](<https://github.com/nwtgck/go-piping-server>)
-* [Piping Server for WCF in C#](<https://github.com/juner/PipingServer.NET>)
+* [Piping Server for .NET in C#](<https://github.com/juner/PipingServer.NET>)
 
 
 ## Applications using Piping Server
