@@ -24,8 +24,9 @@
 * [URL-getting agent](https://github.com/nwtgck/piping-url-agent)
 
 ### Other Implementations
-* [Piping Server written in Go language](<https://github.com/nwtgck/go-piping-server>)
-* [Piping Server for .NET in C#](<https://github.com/juner/PipingServer.NET>)
+* [Piping Server written in Go language](https://github.com/nwtgck/go-piping-server)
+* [Piping Server for .NET in C#](https://github.com/juner/PipingServer.NET)
+* [Piping Server written in Rust](https://github.com/nwtgck/piping-server-rust)
 
 
 ## Applications using Piping Server
