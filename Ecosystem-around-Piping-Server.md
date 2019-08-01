@@ -26,7 +26,8 @@
 ### Other Implementations
 * [Piping Server written in Go language](https://github.com/nwtgck/go-piping-server)
 * [Piping Server for .NET in C#](https://github.com/juner/PipingServer.NET)
-* [Piping Server written in Rust](https://github.com/nwtgck/piping-server-rust)
+* [Piping Server written in Rust (Hyper)](https://github.com/nwtgck/piping-server-rust)
+* [Piping Server written in Rust (Tiny-http)](https://github.com/nwtgck/tiny-http-piping-server-rust)
 
 
 ## Applications using Piping Server
