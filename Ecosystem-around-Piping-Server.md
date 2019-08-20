@@ -39,5 +39,5 @@
 
 ## Japanese Posts
 * [Qiita - nwtgck](https://qiita.com/nwtgck/items/78309fc529da7776cba0)
-* [Qiita - Cryolite](https://qiita.com/Cryolite/items/ed8fa237dd8eab54ef2f)
+* [Two-way connection via Piping Server by @Cryolite](https://qiita.com/Cryolite/items/ed8fa237dd8eab54ef2f)
 * [Scrapbox - nwtgck](https://scrapbox.io/nwtgck/search/page?q=%23Piping_Server)
