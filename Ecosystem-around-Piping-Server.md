@@ -22,6 +22,7 @@
 * [Drawing/Handwriting sharing](https://github.com/nwtgck/piping-draw-web)
 * [Static hosting](https://github.com/nwtgck/piping-static-host)
 * [URL-getting agent](https://github.com/nwtgck/piping-url-agent)
+* [Web UI - Piping UI](https://github.com/nwtgck/piping-ui-web)
 
 ### Other Implementations
 * [Piping Server written in Go language](https://github.com/nwtgck/go-piping-server)
