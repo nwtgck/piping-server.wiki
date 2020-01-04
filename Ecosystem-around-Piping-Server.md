@@ -1,5 +1,15 @@
 ## Ecosystem
 
+### Public Servers
+Here are public servers managed by [@nwtgck](https://github.com/nwtgck). Other servers can be found manged by others and you can also run your own server.
+- <https://ppng.ml> (alias: <https://piping.ml>)
+- <https://piping.glitch.me>
+- <https://piping.arukascloud.io>
+- <https://ppng.herokuapp.com>
+- <https://piping-92sr2pvuwg14.runkit.sh>
+- <https://ppng.now.sh>
+- <https://piping.unubo.app>
+
 ### Applications
 * [End-to-end encryption & public key authemtication messaging](https://github.com/nwtgck/piping-chat-web)
 * Phone
