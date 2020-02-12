@@ -4,7 +4,6 @@
 Here are public servers managed by [@nwtgck](https://github.com/nwtgck). Other servers can be found manged by others and you can also run your own server.
 - <https://ppng.io> (alias: <https://ppng.ml>, <https://piping.ml>)
 - <https://piping.glitch.me>
-- <https://piping.arukascloud.io>
 - <https://ppng.herokuapp.com>
 - <https://piping-92sr2pvuwg14.runkit.sh>
 - <https://ppng.now.sh>
