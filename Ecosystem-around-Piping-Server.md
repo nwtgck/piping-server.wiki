@@ -22,6 +22,7 @@ Here are public servers managed by [@nwtgck](https://github.com/nwtgck). Other s
 * [Static hosting](https://github.com/nwtgck/piping-static-host)
 * [URL-getting agent](https://github.com/nwtgck/piping-url-agent)
 * [Web UI - Piping UI](https://github.com/nwtgck/piping-ui-web)
+* [Piping Server with Auth0](https://github.com/nwtgck/auth0-piping-server)
 
 ### Deployment
 * [Heroku - one-click deploy](https://elements.heroku.com/buttons/nwtgck/piping-server)
