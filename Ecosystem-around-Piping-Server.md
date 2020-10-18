@@ -6,7 +6,7 @@ Here are public servers managed by [@nwtgck](https://github.com/nwtgck). Other s
 - <https://ppng.io:8443/> (Rust Hyper)
 - <https://piping.glitch.me>
 - <https://ppng.herokuapp.com>
-- <https://piping-92sr2pvuwg14.runkit.sh>
+- <https://piping-47q675ro2guv.runkit.sh>
 
 ### Applications
 * [End-to-end encryption & public key authemtication messaging](https://github.com/nwtgck/piping-chat-web)
