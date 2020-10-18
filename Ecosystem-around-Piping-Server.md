@@ -7,8 +7,6 @@ Here are public servers managed by [@nwtgck](https://github.com/nwtgck). Other s
 - <https://piping.glitch.me>
 - <https://ppng.herokuapp.com>
 - <https://piping-92sr2pvuwg14.runkit.sh>
-- <https://ppng.now.sh>
-- <https://piping.unubo.app>
 
 ### Applications
 * [End-to-end encryption & public key authemtication messaging](https://github.com/nwtgck/piping-chat-web)
