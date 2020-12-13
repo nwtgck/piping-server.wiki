@@ -23,7 +23,7 @@ Here are public servers managed by [@nwtgck](https://github.com/nwtgck). Other s
 * Port forwarding/Tunneling
   - [portwarp](https://github.com/essa/portwarp)
   - [piping-tunnel](https://github.com/nwtgck/go-piping-tunnel)
-* [Piping Server with Auth0](https://github.com/nwtgck/auth0-piping-server)
+* [Piping Server with JWT authentication such as Auth0](https://github.com/nwtgck/jwt-piping-server)
 * [SSH over Piping Server on Web browser](https://github.com/nwtgck/piping-ssh-web)
 * [VNC over Piping Server on Web browser](https://github.com/nwtgck/piping-vnc-web)
 
