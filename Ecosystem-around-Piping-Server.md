@@ -35,8 +35,8 @@ Here are public servers managed by [@nwtgck](https://github.com/nwtgck). Other s
 * [Node.js on GraalVM](<https://github.com/nwtgck/docker-graalvm-node-piping-server>)
 * [HTTP/2 by reverse proxy](<https://github.com/nwtgck/piping-server-http2-docker-compose>)
 * [Load balancer](<https://github.com/nwtgck/piping-server-load-balancer-docker-compose>)
-* [Now - ZEIT](https://github.com/nwtgck/piping-server-now)
 * [Onion Service (Tor)](<https://github.com/nwtgck/piping-server-onion-service-docker-compose>)
+* [Basic auth](https://github.com/nwtgck/piping-server-basic-auth-docker-compose)
 
 ### Other Implementations
 * [Piping Server written in Go language](https://github.com/nwtgck/go-piping-server)
