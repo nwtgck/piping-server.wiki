@@ -1,1 +1,58 @@
-WIP
+Piping Server is designed for self-hosting easily for security and privacy purposes.
+
+## way1: Docker
+
+Run on <http://localhost:8181>
+
+```bash
+docker run -p 8181:8080 nwtgck/piping-server
+```
+
+### Docker with restart=always
+
+Run on <http://localhost:8181>
+
+```bash
+docker run -p 8181:80 -d --restart=always nwtgck/piping-server --http-port=80
+```
+
+## way2: Glitch
+
+Remix with <https://glitch.com/~piping>
+
+
+## way3: Runkit
+
+Clone this notebook with <https://runkit.com/nwtgck/piping>
+
+## way4: Repl.it
+
+Fork with <https://repl.it/@nwtgck/piping>
+
+## way5: Heroku
+
+Deploy to Heroku: <https://elements.heroku.com/buttons/nwtgck/piping-server>
+
+## way6: npm
+
+```bash
+# Install
+npm install -g piping-server
+# Run a server
+piping-server
+```
+
+## way7: npmx
+
+```bash
+npx piping-server
+```
+
+## way8: single binary
+
+```bash
+wget https://github.com/nwtgck/piping-server-pkg/releases/download/v1.2.3/piping-server-linux
+chmod +x piping-server-linux
+./piping-server-linux --http-port=8888
+```
+
