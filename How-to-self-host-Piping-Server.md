@@ -56,3 +56,8 @@ piping-server --http-port=8181
 npx piping-server --http-port=8181
 ```
 
+## way9: Rust
+<https://github.com/nwtgck/piping-server-rust>
+
+## way10: Go
+<https://github.com/nwtgck/go-piping-server>
