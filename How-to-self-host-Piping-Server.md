@@ -33,26 +33,26 @@ Fork with <https://repl.it/@nwtgck/piping>
 
 Deploy to Heroku: <https://elements.heroku.com/buttons/nwtgck/piping-server>
 
-## way6: npm
+## way6: single binary
+
+```bash
+curl -LO https://github.com/nwtgck/piping-server-pkg/releases/download/v1.2.3/piping-server-linux
+chmod +x piping-server-linux
+./piping-server-linux --http-port=8888
+```
+
+## way7: npm
 
 ```bash
 # Install
 npm install -g piping-server
 # Run a server
-piping-server
+piping-server --http-port=8181
 ```
 
-## way7: npmx
+## way8: npmx
 
 ```bash
-npx piping-server
-```
-
-## way8: single binary
-
-```bash
-wget https://github.com/nwtgck/piping-server-pkg/releases/download/v1.2.3/piping-server-linux
-chmod +x piping-server-linux
-./piping-server-linux --http-port=8888
+npx piping-server --http-port=8181
 ```
 
