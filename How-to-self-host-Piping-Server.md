@@ -1,4 +1,4 @@
-Piping Server is designed for self-hosting easily for security and privacy purposes.
+Piping Server is designed for self-hosting easily for security and privacy purposes. It can be deployed on Linux, macOS and Windows.
 
 ## way1: Docker
 
