@@ -41,6 +41,9 @@ chmod +x piping-server-linux
 ./piping-server-linux --http-port=8888
 ```
 
+see <https://github.com/nwtgck/piping-server-pkg> to find ways to deploy on macOS and Windows.
+
+
 ## way7: npm
 
 ```bash
