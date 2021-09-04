@@ -53,7 +53,7 @@ npm install -g piping-server
 piping-server --http-port=8181
 ```
 
-## way8: npmx
+## way8: npx
 
 ```bash
 npx piping-server --http-port=8181
