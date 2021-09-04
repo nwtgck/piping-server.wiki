@@ -60,7 +60,7 @@ npx piping-server --http-port=8181
 ```
 
 ## way9: Rust
-Binaries are found in the release. 
+Binaries are found in the release.  
 <https://github.com/nwtgck/piping-server-rust>
 
 ## way10: Go
