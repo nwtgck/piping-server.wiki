@@ -36,6 +36,7 @@ Here are public servers managed by [@nwtgck](https://github.com/nwtgck). Other s
 * [HTTP/2 by reverse proxy](<https://github.com/nwtgck/piping-server-http2-docker-compose>)
 * [Load balancer](<https://github.com/nwtgck/piping-server-load-balancer-docker-compose>)
 * [Onion Service (Tor)](<https://github.com/nwtgck/piping-server-onion-service-docker-compose>)
+* [Onion Service (Tor) easily to deploy](<https://replit.com/@nwtgck/piping-server-onion-service?v=1>)
 * [Basic auth](https://github.com/nwtgck/piping-server-basic-auth-docker-compose)
 
 ### Other Implementations
