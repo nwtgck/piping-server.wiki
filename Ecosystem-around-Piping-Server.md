@@ -2,8 +2,9 @@
 
 ### Public Servers
 Here are public servers managed by [@nwtgck](https://github.com/nwtgck). Other servers can be found manged by others and you can also run your own server.
-- <https://ppng.io> (alias: <https://ppng.ml>, <https://piping.ml>)
+- <https://ppng.io>
 - <https://ppng.io:8443/> (Rust Hyper)
+- <https://piping.nwtgck.repl.co>
 - <https://piping.glitch.me>
 - <https://ppng.herokuapp.com>
 - <https://piping-47q675ro2guv.runkit.sh>
