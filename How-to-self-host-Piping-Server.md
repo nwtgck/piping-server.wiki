@@ -36,8 +36,8 @@ Deploy to Heroku: <https://elements.heroku.com/buttons/nwtgck/piping-server>
 ## way6: single binary
 
 ```bash
-curl -L https://github.com/nwtgck/piping-server-pkg/releases/download/v1.7.0-2/piping-server-pkg-linuxstatic-x64.tar.gz | tar xzvf -
-./piping-server-pkg-linuxstatic-x64/piping-server --http-port=8888
+curl -L https://github.com/nwtgck/piping-server-pkg/releases/download/v1.12.0/piping-server-pkg-linuxstatic-x64.tar.gz | tar xzvf -
+./piping-server-pkg-linuxstatic-x64/piping-server --http-port=8181
 ```
 
 see <https://github.com/nwtgck/piping-server-pkg> to find ways to deploy on macOS and Windows.
