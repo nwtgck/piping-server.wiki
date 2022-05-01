@@ -52,7 +52,7 @@ curl -L https://github.com/nwtgck/piping-server-pkg/releases/download/v1.12.1/pi
 
 ```bash
 curl -L https://github.com/nwtgck/piping-server-pkg/releases/download/v1.12.1/piping-server-pkg-linuxstatic-x64.tar.gz | tar xzvf -
-sudo ./piping-server-pkg-linuxstatic-x64/piping-server --http-port=8080 --enable-https --https-port=8443 --key-path=/etc/letsencrypt/live/ex.nwtgck.org/privkey.pem --crt-path=/etc/letsencrypt/live/ex.nwtgck.org/fullchain.pem
+sudo ./piping-server-pkg-linuxstatic-x64/piping-server --http-port=8080 --enable-https --https-port=8443 --key-path=/etc/letsencrypt/live/ex.nwtgck.org/privkey.pem --crt-path=/etc/letsencrypt/live/your_domain/fullchain.pem
 ```
 
 see <https://github.com/nwtgck/piping-server-pkg> to find ways to deploy on macOS and Windows.
