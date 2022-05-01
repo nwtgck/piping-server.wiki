@@ -16,6 +16,14 @@ Run on <http://localhost:8181>
 docker run -p 8181:80 -d --restart=always nwtgck/piping-server --http-port=80
 ```
 
+### HTTPS with Let's Encrypt
+
+Run HTTP on `http://your_domain:8080/` and HTTPS on `https://your_domain:8443/`
+
+```
+docker run -v /etc/letsencrypt:/etc/letsencrypt:ro -p 8080:8080 -p 8443:8443 nwtgck/piping-server --http-port=8080 --enable-https --https-port=8443 --key-path=/etc/letsencrypt/live/your_domain/privkey.pem --crt-path=/etc/letsencrypt/live/ex.nwtgck.org/fullchain.pem
+```
+
 ## way 2: Glitch
 
 Remix with <https://glitch.com/~piping>
