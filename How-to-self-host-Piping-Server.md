@@ -50,14 +50,13 @@ Clone this notebook with <https://runkit.com/nwtgck/piping>
 
 ## way 6: single binary
 
-Run HTTP on `http://your_domain:8080/` and HTTPS on `https://your_domain:8443/`
-
 ```bash
 curl -L https://github.com/nwtgck/piping-server-pkg/releases/download/v1.12.1/piping-server-pkg-linuxstatic-x64.tar.gz | tar xzvf -
 ./piping-server-pkg-linuxstatic-x64/piping-server --http-port=8181
 ```
 
 ### HTTPS with Let's Encrypt
+Run HTTP on `http://your_domain:8080/` and HTTPS on `https://your_domain:8443/`
 
 ```bash
 curl -L https://github.com/nwtgck/piping-server-pkg/releases/download/v1.12.1/piping-server-pkg-linuxstatic-x64.tar.gz | tar xzvf -
