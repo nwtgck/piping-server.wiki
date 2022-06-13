@@ -28,7 +28,7 @@ docker run -v /etc/letsencrypt:/etc/letsencrypt:ro -p 8080:8080 -p 8443:8443 nwt
 ## way 2: single binary
 
 ```bash
-curl -L https://github.com/nwtgck/piping-server-pkg/releases/download/v1.12.1/piping-server-pkg-linuxstatic-x64.tar.gz | tar xzvf -
+curl -L https://github.com/nwtgck/piping-server-pkg/releases/download/v1.12.3/piping-server-pkg-linuxstatic-x64.tar.gz | tar xzvf -
 ./piping-server-pkg-linuxstatic-x64/piping-server --http-port=8181
 ```
 
