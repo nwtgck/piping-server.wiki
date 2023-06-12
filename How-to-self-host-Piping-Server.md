@@ -44,7 +44,7 @@ see <https://github.com/nwtgck/piping-server-pkg> to find ways to deploy on macO
 
 ## way 3: Replit
 
-Fork with <https://repl.it/@nwtgck/piping>  
+Fork with <https://replit.com/@nwtgck/piping>  
 <img width="340" alt="image" src="https://user-images.githubusercontent.com/10933561/167054343-70266124-6e7d-4d0f-bdf9-ee5422ef86d0.png">
 
 
