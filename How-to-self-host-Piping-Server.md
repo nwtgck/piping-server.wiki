@@ -42,31 +42,25 @@ sudo ./piping-server-pkg-linuxstatic-x64/piping-server --http-port=8080 --enable
 
 see <https://github.com/nwtgck/piping-server-pkg> to find ways to deploy on macOS and Windows.
 
-## way 3: Repl.it
+## way 3: Replit
 
 Fork with <https://repl.it/@nwtgck/piping>  
 <img width="340" alt="image" src="https://user-images.githubusercontent.com/10933561/167054343-70266124-6e7d-4d0f-bdf9-ee5422ef86d0.png">
 
 
-## way 4: Heroku
-
-Deploy to Heroku: <https://elements.heroku.com/buttons/nwtgck/piping-server>  
-<img width="256" alt="image" src="https://user-images.githubusercontent.com/10933561/167054453-3d147265-ecf0-404c-91db-351225395dca.png">
-
-
-## way 5: Glitch
+## way 4: Glitch
 
 Remix with <https://glitch.com/~piping>  
 <img width="284" alt="image" src="https://user-images.githubusercontent.com/10933561/167054396-571cd982-b7a3-4dc3-b247-bde86827fdad.png">
 
 
-## way 6: Runkit
+## way 5: Runkit
 
 Clone this notebook with <https://runkit.com/nwtgck/piping>  
 <img width="280" alt="image" src="https://user-images.githubusercontent.com/10933561/167054569-ac3eade7-cc7b-4e18-8197-b7cea8d81dbd.png">
 
 
-## way 7: npm
+## way 6: npm
 
 ```bash
 # Install
@@ -75,15 +69,15 @@ npm install -g piping-server
 piping-server --http-port=8181
 ```
 
-## way 8: npx
+## way 7: npx
 
 ```bash
 npx piping-server --http-port=8181
 ```
 
-## way 9: Rust
+## way 8: Rust
 Binaries are found in the release.  
 <https://github.com/nwtgck/piping-server-rust>
 
-## way 10: Go
+## way 9: Go
 <https://github.com/nwtgck/go-piping-server>
